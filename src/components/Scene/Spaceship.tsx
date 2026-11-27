@@ -97,9 +97,9 @@ const Spaceship: React.FC = () => {
                     >
                         CLUB ROBOTIQUE
                         {"\n"}
-                        Tous les vendredis
+                        Tous les samedis
                         {"\n"}
-                        16h - 18h
+                        10h - 12h
                     </Text>
                 </group>
 
